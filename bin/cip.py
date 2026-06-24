@@ -40,15 +40,19 @@ server_timeout = eval(config_default["timeout"])
 list_keys_return = eval(config_default["fields"])
 # Config to display fields name or not
 # 配置是否显示字段名
-if config_default["fields_name"].lower() == "off":
-    display_field_name = False
-else:
+if config_default.get("fields_name", "on").lower() == "on":
     display_field_name = True
+else:
+    display_field_name = False
 
 # Initiate the server info of EdgeScape Facilitator
 # 初始化 Edgescape Facilitator 服务器信息
 config_stanza = "EDGESCAPE"
 config_edgescape = config_parser[config_stanza]
+if config_edgescape.get("server_info", "off").lower() == "off":
+    display_server_info = False
+else:
+    display_server_info = True
 server_es = config_edgescape["server"]
 server_port = eval(config_edgescape["port"])
 
@@ -456,8 +460,11 @@ if __name__ == "__main__":
     if (args.input or args.file):
         # _DEBUG_FLAG
         # print("参数详情: {:}".format(args))
-        tip_msg = "{:} SERVER: {:}:{:}".format("=" * 5, server_es, server_port)
-        print(tip_msg)
+        if (display_server_info):
+            tip_msg = "{:} SERVER: {:}:{:}".format("=" * 5, server_es, server_port)
+            print(tip_msg)
+        else:
+            pass
 
         # Use the input "-d" as DNS server
         # 使用输入时指定的dns服务器

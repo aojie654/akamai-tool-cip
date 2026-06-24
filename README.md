@@ -66,6 +66,7 @@ python3 --version
       - If you can't or you don't want to use /etc/resolv.conf as the resolve file, set the values of resolv_path which the path of resolv file you want to use.
    3. (Optional) Edit the Timeout and Field limit in section: `[DEFAULT]`.
    4. Edit the server info of EdgeScape in the section: `[EDGESCAPE]`.
+      1. (Optional) You can change the value `server_info` to `ON` to display the server info in output.
 5. For e.g. the path `cip.py` is `/Users/user/git/akamai-tool-cip/bin/cip.py`, validate the cip works or not:
 
    ``` shell

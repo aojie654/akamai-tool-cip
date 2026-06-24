@@ -1,12 +1,15 @@
 {
     "version": {
         "Name": "Akamai Tools - cip",
-        "Version": "0.3.0",
-        "Time": "2026-06-24 19:04:09",
+        "Version": "0.3.1",
+        "Time": "2026-06-24 21:36:14",
         "Author": "Shengjie Ao",
         "Email": "sao@akamai.com"
     },
     "log": {
+        "0.3.1": [
+            "Add: Support server info control in output."
+        ],
         "0.3.0": [
             "Update: Remove excess variables.",
             "Update: Move to a didacated repo.",

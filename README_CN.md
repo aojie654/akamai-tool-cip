@@ -66,6 +66,7 @@ python3 --version
       - 如果你无法或者不想使用 /etc/resolv.conf 作为解析文件, 那么就将 resolv_path 设置为你希望使用的解析文件的路径.
    3. (可选) 修改 `[DEFAULT]` 中的 EdgeSacpe 服务器请求超时时间及字段显示信息.
    4. 修改 `[EDGESCAPE]` 中的 EdgeScape 服务器信息.
+      1. (可选) 可以通过设置 `server_info` 的值为 `ON` 在输出结果中包含服务器信息.
 5. 以 cip.py 路径为 `/Users/user/git/akamai-tool-cip/bin/cip.py` 为例, 通过以下命令查看 cip 是否运行正常:
 
    ``` shell
