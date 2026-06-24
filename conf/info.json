@@ -1,0 +1,53 @@
+{
+    "version": {
+        "Name": "Akamai Tools - cip",
+        "Version": "0.3.0",
+        "Time": "2026-06-24 19:04:09",
+        "Author": "Shengjie Ao",
+        "Email": "sao@akamai.com"
+    },
+    "log": {
+        "0.3.0": [
+            "Update: Remove excess variables.",
+            "Update: Move to a didacated repo.",
+            "Remove: cip self-update."
+        ],
+        "0.2.7": [
+            "Add: Support DNS resolve for Termux on Android."
+        ],
+        "0.2.6": [
+            "Fix: hostname match"
+        ],
+        "0.2.5": [
+            "fix: python regex"
+        ],
+        "0.2.4": [
+            "fix: asnum"
+        ],
+        "0.2.3": [
+            "Add: Country name lookup by country code."
+        ],
+        "0.2.2": [
+            "Add: Allow to set fields set.",
+            "Add: Allow to set disable the fields name."
+        ],
+        "0.2.1": [
+            "Update: cip update."
+        ],
+        "0.2.0": [
+            "Update: Merge akamai-cip-server & akamai-cip-client",
+            "Update: Depart the config file.",
+            "Update: Depart the version file."
+        ],
+        "0.1.1": [
+            "Add: Version log."
+        ],
+        "0.1.0": [
+            "Add: 1st version of cip Python",
+            "Add: Support multiple IPs / files.",
+            "Add: Custom DNS.",
+            "Add: helper.",
+            "Add: Update."
+        ]
+    }
+}
